@@ -1,0 +1,43 @@
+services:
+  - type: web
+    name: mikasa-telegram-bot
+    runtime: python
+    plan: free
+    buildCommand: pip install --upgrade pip && pip install -r requirements.txt
+    startCommand: python -u -m bot.mikasa_bot
+    healthCheckPath: /health
+    envVars:
+      - key: MALLOC_ARENA_MAX
+        value: "2"
+      - key: BOT_TOKEN
+        sync: false
+      - key: GROQ_API_KEY
+        sync: false
+      - key: API_ID
+        sync: false
+      - key: API_HASH
+        sync: false
+      - key: GROQ_API_KEY_2
+        sync: false
+      - key: GROQ_API_KEY_3
+        sync: false
+      - key: GROQ_API_KEY_4
+        sync: false
+      - key: GEMINI_TTS_API_KEY
+        sync: false
+      - key: GEMINI_TTS_API_KEY_2
+        sync: false
+      - key: GEMINI_TTS_API_KEY_3
+        sync: false
+      - key: GEMINI_TTS_API_KEY_4
+        sync: false
+      - key: GEMINI_SEARCH_API_KEY
+        sync: false
+      - key: GEMINI_SEARCH_API_KEY_2
+        sync: false
+      - key: GEMINI_SEARCH_API_KEY_3
+        sync: false
+      - key: MONGODB_URI
+        sync: false
+      - key: MONGODB_DB
+        value: mikasa

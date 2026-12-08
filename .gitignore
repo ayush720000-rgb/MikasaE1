@@ -1,0 +1,32 @@
+# Python caches and build output
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+
+# Secrets and local settings (.env.example stays tracked)
+.env
+.env.*
+!.env.example
+*.session
+*.session.txt
+
+# Temp files from atomic writes
+.store-*.tmp
+*.tmp
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Runtime data written by the bot when MONGODB_URI is not set (DATA_DIR defaults to bot/).
+# These are live player balances and game history: keep them out of git.
+/bot/*.json
+/bot/emoji/
+/bot/mikasa_mtproto*
+
+# Docker data volume (live player data)
+/data/

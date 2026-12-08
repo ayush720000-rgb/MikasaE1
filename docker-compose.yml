@@ -1,0 +1,15 @@
+services:
+  mikasa:
+    build: .
+    container_name: mikasa-bot
+    env_file:
+      - path: .env          # your secrets stay in .env, which is never copied into the image
+        required: false     # the container still starts (and fails clearly) if .env is missing
+    environment:
+      DATA_DIR: /data
+      PORT: "10000"
+    ports:
+      - "10000:10000"
+    volumes:
+      - ./data:/data        # live data survives rebuilds and restarts
+    restart: unless-stopped

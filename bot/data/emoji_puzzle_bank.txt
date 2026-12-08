@@ -1,0 +1,273 @@
+# Curated Emoji Guesser puzzles (hand-checked, no AI needed).
+# Section header: [category:difficulty]   (easy/medium = 2 emojis, hard = 3 emojis)
+# Line format:    emoji emoji [emoji] | Answer | PART/PART[/PART] | answer emoji
+# Answers must be a single word (letters, with an optional inner - ' or .).
+
+[companies:easy]
+🍎 📱 | Apple | APPLE/PHONE | 🍎
+👟 ✔️ | Nike | SHOE/SWOOSH | 👟
+☕ 🧜‍♀️ | Starbucks | COFFEE/MERMAID | ☕
+📺 🔴 | Netflix | TV/RED | 🎬
+🚗 ⚡ | Tesla | CAR/ELECTRIC | ⚡
+🍔 🤡 | McDonald's | BURGER/CLOWN | 🍟
+🐭 🏰 | Disney | MOUSE/CASTLE | 🏰
+🧱 🧸 | Lego | BRICK/TOY | 🧱
+📦 🌴 | Amazon | PACKAGE/RAINFOREST | 📦
+🔍 🌈 | Google | SEARCH/COLORFUL | 🔍
+🙂 📖 | Facebook | FACE/BOOK | 📘
+👻 📸 | Snapchat | GHOST/PHOTO | 👻
+🎧 🟢 | Spotify | MUSIC/GREEN | 🎵
+🐚 ⛽ | Shell | SHELL/FUEL | 🐚
+🥤 🔵 | Pepsi | SODA/BLUE | 🥤
+🍊 🥤 | Fanta | ORANGE/SODA | 🍊
+🧚 🥤 | Sprite | FAIRY/SODA | 🧚
+🍗 🪣 | KFC | CHICKEN/BUCKET | 🍗
+🏎️ 🐴 | Ferrari | RACE CAR/HORSE | 🐴
+🐂 🏎️ | Lamborghini | BULL/SUPERCAR | 🐂
+🚙 🇯🇵 | Toyota | CAR/JAPAN | 🚙
+🛋️ 🇸🇪 | Ikea | FURNITURE/SWEDEN | 🛋️
+🪟 💻 | Microsoft | WINDOWS/COMPUTER | 🪟
+❎ 📦 | Xbox | X/BOX | 🎮
+🚕 📱 | Uber | TAXI/APP | 🚕
+🐆 🚗 | Jaguar | CAT/CAR | 🐆
+🐊 👕 | Lacoste | CROCODILE/SHIRT | 🐊
+⌚ 👑 | Rolex | WATCH/CROWN | ⌚
+
+[companies:medium]
+🫵 📺 | YouTube | YOU/TUBE | ▶️
+❓ 📱 | WhatsApp | WHAT'S/APP | 💬
+🔄 🛒 | Flipkart | FLIP/CART | 🛒
+🧰 🐱 | Kitkat | KIT/CAT | 🍫
+🪺 🍫 | Nestle | NEST/CHOCOLATE | 🍫
+🍫 🟣 | Cadbury | CHOCOLATE/PURPLE | 🍫
+🍅 🛵 | Zomato | TOMATO/DELIVERY | 🍅
+⏰ 🎶 | TikTok | CLOCK/MUSIC | 🎵
+✈️ 🛏️ | Airbnb | AIR/BED | 🏠
+💸 🤝 | PayPal | PAY/PAL | 💳
+🔮 🗄️ | Oracle | ORACLE/DATABASE | 🔮
+💳 🛂 | Visa | CARD/PASSPORT | 💳
+🚘 ⭐ | Mercedes | CAR/STAR | ⭐
+🥛 🧈 | Amul | MILK/BUTTER | 🧈
+🐦 💬 | Twitter | BIRD/TWEET | 🐦
+📸 📲 | Instagram | PHOTO/APP | 📸
+✈️ 📨 | Telegram | PLANE/MESSAGE | ✈️
+🚗 💍 | Audi | CAR/RINGS | 🚗
+🥽 ♾️ | Meta | VR/INFINITY | ♾️
+🍪 🥛 | Oreo | COOKIE/MILK | 🍪
+🍫 🥜 | Snickers | CHOCOLATE/PEANUT | 🍫
+🍄 🎮 | Nintendo | MARIO/GAME | 🎮
+🐆 👟 | Puma | CAT/SHOE | 🐆
+👟 3️⃣ | Adidas | SHOE/THREE | 👟
+📷 💣 | Canon | CAMERA/CANNON | 📷
+🚇 🥪 | Subway | TRAIN/SANDWICH | 🥪
+
+[companies:hard]
+☕ 🧜‍♀️ 💚 | Starbucks | COFFEE/MERMAID/GREEN | ☕
+👟 ✔️ 🏀 | Nike | SHOE/SWOOSH/BASKETBALL | 👟
+🍎 📱 🎧 | Apple | FRUIT/PHONE/EARBUDS | 🍎
+📦 🌴 😊 | Amazon | PACKAGE/RAINFOREST/SMILE | 📦
+🔍 🌈 🗺️ | Google | SEARCH/COLORFUL/MAPS | 🔍
+🚗 ⚡ 🚀 | Tesla | CAR/ELECTRIC/ROCKET | ⚡
+🍔 🤡 🍟 | McDonald's | BURGER/CLOWN/FRIES | 🍔
+🐭 🏰 ✨ | Disney | MOUSE/CASTLE/MAGIC | 🏰
+🧱 🧸 🏗️ | Lego | BRICK/TOY/BUILD | 🧱
+🐴 🏎️ 🇮🇹 | Ferrari | HORSE/RACE CAR/ITALY | 🐴
+🐂 🏎️ 🇮🇹 | Lamborghini | BULL/SUPERCAR/ITALY | 🐂
+🧂 🚚 ☕ | Tata | SALT/TRUCK/TEA | 🧂
+🔗 📥 💼 | LinkedIn | LINK/IN/JOB | 💼
+🚗 ⭕ 4️⃣ | Audi | CAR/RING/FOUR | 🚗
+🍫 🟣 🥛 | Cadbury | CHOCOLATE/PURPLE/MILK | 🍫
+🍅 🛵 🍽️ | Zomato | TOMATO/SCOOTER/FOOD | 🍅
+👻 📸 🔥 | Snapchat | GHOST/PHOTO/STREAK | 👻
+🙂 📖 👍 | Facebook | FACE/BOOK/LIKE | 📘
+🐦 💬 🔵 | Twitter | BIRD/TWEET/BLUE | 🐦
+❓ 💬 📱 | WhatsApp | WHAT'S/CHAT/APP | 💬
+🍄 🎮 🔴 | Nintendo | MARIO/GAME/RED | 🎮
+🎮 ❌ ⭕ | PlayStation | GAME/CROSS/CIRCLE | 🎮
+✈️ 🛏️ 🏡 | Airbnb | AIR/BED/HOME | 🏠
+⌚ 👑 💎 | Rolex | WATCH/CROWN/LUXURY | ⌚
+🪺 🍫 ☕ | Nestle | NEST/CHOCOLATE/COFFEE | 🍫
+🐊 👕 🎾 | Lacoste | CROCODILE/SHIRT/TENNIS | 🐊
+🚕 📱 📍 | Uber | TAXI/APP/LOCATION | 🚕
+📺 🔴 🍿 | Netflix | TV/RED/POPCORN | 🍿
+🎧 🟢 🎵 | Spotify | HEADPHONES/GREEN/MUSIC | 🎧
+🛋️ 🇸🇪 🔧 | Ikea | FURNITURE/SWEDEN/ASSEMBLY | 🛋️
+
+[movies:easy]
+🦈 🦷 | Jaws | SHARK/TEETH | 🦈
+❄️ 👸 | Frozen | SNOW/PRINCESS | ❄️
+🚢 🧊 | Titanic | SHIP/ICEBERG | 🚢
+🧞 🪔 | Aladdin | GENIE/LAMP | 🧞
+🕷️ 🦸 | Spider-Man | SPIDER/MAN | 🕷️
+🦇 🦸 | Batman | BAT/MAN | 🦇
+🤖 🗑️ | WALL-E | ROBOT/TRASH | 🤖
+🚗 🏁 | Cars | CAR/RACE | 🏎️
+🐀 👨‍🍳 | Ratatouille | RAT/CHEF | 🐀
+🥊 🪨 | Rocky | BOXING/ROCK | 🥊
+🧌 🟢 | Shrek | OGRE/GREEN | 🧌
+👻 🚫 | Ghostbusters | GHOST/BUSTERS | 👻
+🎈 🏠 | Up | BALLOONS/HOUSE | 🎈
+🏟️ ⚔️ | Gladiator | ARENA/SWORD | ⚔️
+🃏 🤡 | Joker | CARD/CLOWN | 🃏
+🤼 🇮🇳 | Dangal | WRESTLING/INDIA | 🤼
+🙏 👨‍👧 | Godfather | GOD/FATHER | 🌹
+🩷 👱‍♀️ | Barbie | PINK/DOLL | 🎀
+🦜 🇧🇷 | Rio | PARROT/BRAZIL | 🦜
+⚡ 🐕 | Bolt | LIGHTNING/DOG | ⚡
+⚡ 🔨 | Thor | LIGHTNING/HAMMER | 🔨
+💚 💪 | Hulk | GREEN/STRONG | 💪
+👠 🕛 | Cinderella | SHOE/MIDNIGHT | 👠
+🪵 🤥 | Pinocchio | WOOD/LIAR | 🤥
+🦌 👶 | Bambi | DEER/BABY | 🦌
+🗼 💇‍♀️ | Tangled | TOWER/HAIR | 💇‍♀️
+😱 🔪 | Scream | SHOCK/KNIFE | 😱
+🪖 🇮🇳 | Jawan | SOLDIER/INDIA | 🪖
+🐘 🎪 | Dumbo | ELEPHANT/CIRCUS | 🐘
+👽 🚀 | Alien | ALIEN/SPACESHIP | 👽
+
+[movies:medium]
+🏜️ 🪱 | Dune | DESERT/WORM | 🏜️
+🕶️ 💊 | Matrix | SUNGLASSES/PILL | 💊
+🌊 🏝️ | Moana | OCEAN/ISLAND | 🌊
+🧑‍🚀 🌌 | Interstellar | ASTRONAUT/GALAXY | 🌌
+🏏 🌾 | Lagaan | CRICKET/CROP | 🏏
+🌸 🪓 | Pushpa | FLOWER/AXE | 🌸
+🍬 🤫 | Barfi | SWEET/SILENT | 🍬
+🍷 💔 | Devdas | DRINK/HEARTBREAK | 💔
+💀 🎸 | Coco | SKULL/GUITAR | 🎸
+⚛️ 💣 | Oppenheimer | ATOM/BOMB | ⚛️
+🔵 🌳 | Avatar | BLUE/TREE | 🔵
+💤 🌀 | Inception | DREAM/SPIN | 🌀
+🪱 🏠 | Parasite | WORM/HOME | 🪱
+🧑‍🚀 ⬇️ | Gravity | ASTRONAUT/DOWN | 🧑‍🚀
+🚌 💣 | Speed | BUS/BOMB | 💨
+🚿 🔪 | Psycho | SHOWER/KNIFE | 🚿
+🪝 🏴‍☠️ | Hook | HOOK/PIRATE | 🪝
+🏹 👩‍🦰 | Brave | ARCHER/REDHEAD | 🏹
+🌤️ 🍂 | Skyfall | SKY/FALL | 🕴️
+💪 🏛️ | Hercules | STRONG/GREEK | 💪
+🐒 🌴 | Tarzan | APE/JUNGLE | 🐒
+🍫 🎩 | Wonka | CHOCOLATE/HAT | 🍫
+📚 ✨ | Matilda | BOOKS/MAGIC | 📚
+🏠 ⚪ | Casablanca | HOUSE/WHITE | 🏠
+🐰 🚓 | Zootopia | BUNNY/POLICE | 🐰
+🦁 🏝️ | Madagascar | LION/ISLAND | 🦁
+🐉 👩 | Mulan | DRAGON/WARRIOR | 🐉
+
+[movies:hard]
+🚢 🧊 💑 | Titanic | SHIP/ICEBERG/ROMANCE | 🚢
+🦈 🦷 🏖️ | Jaws | SHARK/TEETH/BEACH | 🦈
+❄️ 👸 ⛄ | Frozen | SNOW/PRINCESS/SNOWMAN | ❄️
+🏜️ 🪱 🌶️ | Dune | DESERT/WORM/SPICE | 🏜️
+🥊 🪨 🥩 | Rocky | BOXING/ROCK/MEAT | 🥊
+🧌 🟢 🐉 | Shrek | OGRE/GREEN/DRAGON | 🧌
+👱‍♀️ 🩷 🏖️ | Barbie | DOLL/PINK/BEACH | 🎀
+⚛️ 💣 🧑‍🔬 | Oppenheimer | ATOM/BOMB/SCIENTIST | ⚛️
+🧑‍🚀 🌌 🕳️ | Interstellar | ASTRONAUT/GALAXY/BLACK HOLE | 🌌
+⚔️ 🏟️ 🦁 | Gladiator | SWORD/ARENA/LION | ⚔️
+💤 🌀 ⏳ | Inception | DREAM/SPIN/TIME | 🌀
+🪱 🏠 🇰🇷 | Parasite | WORM/HOME/KOREA | 🪱
+🃏 🤡 😂 | Joker | CARD/CLOWN/LAUGH | 🃏
+💀 🎸 🌼 | Coco | SKULL/GUITAR/MARIGOLD | 🎸
+🤼 🇮🇳 🥇 | Dangal | WRESTLING/INDIA/GOLD | 🤼
+🏏 🌾 💰 | Lagaan | CRICKET/CROP/TAX | 🏏
+🔥 🐎 🔫 | Sholay | FIRE/HORSE/GUN | 🔥
+🌸 🪓 🪵 | Pushpa | FLOWER/AXE/WOOD | 🌸
+🔵 🌳 🐉 | Avatar | BLUE/TREE/DRAGON | 🔵
+🚌 💣 💨 | Speed | BUS/BOMB/FAST | 💨
+🚿 🔪 🏨 | Psycho | SHOWER/KNIFE/MOTEL | 🚿
+🧑‍🚀 ⬇️ 🛰️ | Gravity | ASTRONAUT/DOWN/SATELLITE | 🧑‍🚀
+🏎️ ⚡ 🏁 | Cars | CAR/LIGHTNING/RACE | 🏎️
+🎈 🏠 👴 | Up | BALLOONS/HOUSE/OLD MAN | 🎈
+🕶️ 💊 🐇 | Matrix | SUNGLASSES/PILL/RABBIT | 💊
+🌤️ 🍂 🕴️ | Skyfall | SKY/FALL/SPY | 🕴️
+🐀 👨‍🍳 🇫🇷 | Ratatouille | RAT/CHEF/FRANCE | 🐀
+🦁 🦓 🏝️ | Madagascar | LION/ZEBRA/ISLAND | 🦁
+🐰 🦊 🚓 | Zootopia | BUNNY/FOX/POLICE | 🐰
+🐉 ⚔️ 🇨🇳 | Mulan | DRAGON/SWORD/CHINA | 🐉
+
+[items:easy]
+🦷 🪥 | Toothbrush | TOOTH/BRUSH | 🪥
+🌧️ 🧥 | Raincoat | RAIN/COAT | 🧥
+🌞 👓 | Sunglasses | SUN/GLASSES | 🕶️
+🚪 🔔 | Doorbell | DOOR/BELL | 🔔
+🔙 📦 | Backpack | BACK/PACK | 🎒
+⚡ 💡 | Flashlight | FLASH/LIGHT | 🔦
+🍵 🍲 | Teapot | TEA/POT | 🫖
+📖 🔖 | Bookmark | BOOK/MARK | 🔖
+🦷 🧴 | Toothpaste | TOOTH/PASTE | 🧴
+🌧️ 🛡️ | Umbrella | RAIN/SHIELD | ☂️
+🛏️ 📄 | Bedsheet | BED/SHEET | 🛏️
+🧊 🥦 | Fridge | COLD/FOOD | 🧊
+💨 🌀 | Fan | WIND/SPIN | 🌀
+🔌 🔋 | Charger | PLUG/BATTERY | 🔌
+📄 🖇️ | Paperclip | PAPER/CLIP | 🖇️
+💪 🪑 | Armchair | ARM/CHAIR | 🪑
+✋ 👜 | Handbag | HAND/BAG | 👜
+👁️ 👓 | Eyeglasses | EYE/GLASSES | 👓
+🔥 🪵 | Firewood | FIRE/WOOD | 🪵
+🐝 🏠 | Beehive | BEE/HIVE | 🐝
+💳 💵 | Wallet | CARD/CASH | 👛
+🔑 ⛓️ | Keychain | KEY/CHAIN | 🔑
+📝 📖 | Notebook | NOTE/BOOK | 📓
+🌞 🧴 | Sunscreen | SUN/CREAM | 🧴
+👂 📱 | Earphones | EAR/PHONE | 🎧
+👟 🪢 | Shoelace | SHOE/LACE | 👟
+
+[items:medium]
+💇 💨 | Hairdryer | HAIR/AIR | 💨
+🍞 🔥 | Toaster | BREAD/HEAT | 🍞
+🍓 🌀 | Blender | FRUIT/SPIN | 🥤
+🔬 🌊 | Microwave | MICRO/WAVE | 🌊
+🧹 🌪️ | Vacuum | CLEAN/SUCTION | 🧹
+🔢 ➗ | Calculator | NUMBERS/DIVIDE | 🔢
+📺 🕹️ | Remote | TV/CONTROL | 🕹️
+✏️ 🧽 | Eraser | PENCIL/RUB | 🧽
+😴 ☁️ | Pillow | SLEEP/SOFT | 😴
+🛏️ 🥶 | Blanket | BED/COLD | 🛏️
+🪟 🎭 | Curtain | WINDOW/STAGE | 🎭
+👗 🚪 | Wardrobe | CLOTHES/DOOR | 👗
+👔 🪝 | Hanger | SHIRT/HOOK | 👔
+📷 3️⃣ | Tripod | CAMERA/THREE | 📷
+🖊️ 🚗 | Pendrive | PEN/DRIVE | 💾
+🔑 🪧 | Keyboard | KEY/BOARD | ⌨️
+🍱 📦 | Lunchbox | LUNCH/BOX | 🍱
+🏖️ 📄 | Sandpaper | SAND/PAPER | 📄
+💌 📦 | Letterbox | LETTER/BOX | 📬
+📚 💼 | Bookcase | BOOK/CASE | 📚
+🍵 🥄 | Teaspoon | TEA/SPOON | 🥄
+🐶 🏠 | Doghouse | DOG/HOUSE | 🐶
+🌸 🧴 | Perfume | FLOWER/BOTTLE | 🌸
+🧴 💆 | Shampoo | LIQUID/HAIR | 🧴
+☕ 🌡️ | Thermos | COFFEE/HEAT | ☕
+⚽ 🦶 | Football | FOOT/BALL | ⚽
+🌙 💡 | Nightlight | NIGHT/LIGHT | 🌙
+
+[items:hard]
+🌊 🏠 💡 | Lighthouse | SEA/HOUSE/LIGHT | 🌊
+🔥 🪵 🏕️ | Campfire | FIRE/WOOD/CAMP | 🔥
+🐦 🪵 🏠 | Birdhouse | BIRD/WOOD/HOME | 🏠
+🌞 👓 🏖️ | Sunglasses | SUN/GLASSES/BEACH | 🕶️
+🍞 🔥 🧈 | Toaster | BREAD/HEAT/BUTTER | 🍞
+📱 🔌 🔋 | Charger | PHONE/PLUG/BATTERY | 🔌
+🧹 🧙‍♀️ 🎃 | Broomstick | SWEEP/WITCH/HALLOWEEN | 🧹
+🔬 🌊 🔥 | Microwave | MICRO/WAVE/HEAT | 🌊
+🏖️ 📄 🪵 | Sandpaper | SAND/PAPER/WOOD | 📄
+📷 3️⃣ 🦵 | Tripod | CAMERA/THREE/LEGS | 📷
+💪 🪑 🛋️ | Armchair | ARM/CHAIR/COMFORT | 🪑
+🍵 🍲 🔥 | Teapot | TEA/POT/HEAT | 🫖
+💇‍♀️ 💨 🔌 | Hairdryer | HAIR/AIR/PLUG | 💨
+🧊 🥛 🥦 | Fridge | COLD/MILK/VEGETABLES | 🧊
+⏰ 🚨 😴 | Alarm | CLOCK/WARNING/SLEEP | ⏰
+🔙 📦 🏫 | Backpack | BACK/PACK/SCHOOL | 🎒
+🏠 🐶 🦴 | Doghouse | HOME/DOG/BONE | 🐶
+🍱 📦 🏫 | Lunchbox | LUNCH/BOX/SCHOOL | 🍱
+💌 📦 📬 | Letterbox | LETTER/BOX/POST | 📬
+🦷 🌿 🧴 | Toothpaste | TOOTH/MINT/TUBE | 🦷
+🛏️ 🥶 🧶 | Blanket | BED/COLD/WOOL | 🧶
+☕ 🌡️ 🎒 | Thermos | COFFEE/HEAT/TRAVEL | ☕
+🍓 🌀 🥤 | Blender | FRUIT/SPIN/SMOOTHIE | 🥤
+🧹 🌪️ 🔌 | Vacuum | CLEAN/SUCTION/PLUG | 🧹
+👗 🚪 🪞 | Wardrobe | CLOTHES/DOOR/MIRROR | 👗
+🌞 🧴 🏖️ | Sunscreen | SUN/LOTION/BEACH | 🧴
+⚡ 💡 🌙 | Flashlight | FLASH/LIGHT/DARK | 🔦
